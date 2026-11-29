@@ -1,0 +1,16 @@
+[
+  {"id":"W1","question":"Как открыть поиск и замену текста в Word?","relevant_pages":[{"doc_id":"Word-guide.pdf","page":1}],"anchor":"CTRL+H","expected_fact":"Диалог Найти и заменить открывается клавишами CTRL+H."},
+  {"id":"W2","question":"Как создать собственную вкладку ленты в Word?","relevant_pages":[{"doc_id":"Word-guide.pdf","page":3}],"anchor":"Настроить ленту","expected_fact":"Файл → Параметры → Настроить ленту."},
+  {"id":"W3","question":"Где посмотреть документ Word перед печатью?","relevant_pages":[{"doc_id":"Word-guide.pdf","page":5}],"anchor":"справа от других","expected_fact":"Файл → Печать; предварительный просмотр отображается справа."},
+  {"id":"W4","question":"Почему в Word отключаются новые функции при открытии старого документа?","relevant_pages":[{"doc_id":"Word-guide.pdf","page":6}],"anchor":"Режим совместимости","expected_fact":"Действует режим совместимости; преобразование доступно через Файл → Сведения → Преобразовать."},
+  {"id":"E1","question":"Как создать книгу Excel на основе шаблона?","relevant_pages":[{"doc_id":"Excel-guide.pdf","page":2}],"anchor":"Пустая книга","expected_fact":"Файл → Создать; выбрать пустую книгу либо подходящий шаблон."},
+  {"id":"E2","question":"Как найти функцию Excel и проверить её синтаксис?","relevant_pages":[{"doc_id":"Excel-guide.pdf","page":3}],"anchor":"Вставить функцию","expected_fact":"Формулы → Вставить функцию открывает диалог поиска функций и сведений о синтаксисе."},
+  {"id":"E3","question":"Как пригласить коллег редактировать книгу Excel в облаке?","relevant_pages":[{"doc_id":"Excel-guide.pdf","page":3}],"anchor":"отправить приглашения","expected_fact":"Общий доступ в правом верхнем углу → создать ссылку или отправить приглашения."},
+  {"id":"E4","question":"Как вызвать контекстную вкладку Работа с диаграммами в Excel?","relevant_pages":[{"doc_id":"Excel-guide.pdf","page":2}],"anchor":"Работа с диаграммами","expected_fact":"Щёлкнуть элемент диаграммы."},
+  {"id":"P1","question":"Как поменять порядок слайдов в PowerPoint?","relevant_pages":[{"doc_id":"Powerpoint-guide.pdf","page":1}],"anchor":"перетаскивайте","expected_fact":"Перетаскивать эскизы слайдов вверх или вниз по списку."},
+  {"id":"P2","question":"Как создать презентацию PowerPoint из шаблона?","relevant_pages":[{"doc_id":"Powerpoint-guide.pdf","page":2}],"anchor":"Пустая презентация","expected_fact":"Файл → Создать; выбрать пустую презентацию или другой шаблон."},
+  {"id":"P3","question":"Как сделать плавное перемещение объектов между слайдами PowerPoint?","relevant_pages":[{"doc_id":"Powerpoint-guide.pdf","page":3}],"anchor":"Трансформация","expected_fact":"Продублировать слайд, изменить объекты, выделить оба эскиза и выбрать Переходы → Трансформация."},
+  {"id":"P4","question":"Как PowerPoint может предложить оформление слайда после вставки картинки?","relevant_pages":[{"doc_id":"Powerpoint-guide.pdf","page":3}],"anchor":"Идеи для оформления","expected_fact":"Вставить изображение и выбрать макет в области Идеи для оформления."},
+  {"id":"N1","question":"Как восстановить второй фактор входа в корпоративный VPN?","relevant_pages":[],"expected_fact":"В выбранных руководствах нет этой информации."},
+  {"id":"N2","question":"За сколько дней нужно согласовать отпуск с руководителем?","relevant_pages":[],"expected_fact":"В выбранных руководствах нет этой информации."}
+]

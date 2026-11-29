@@ -1,0 +1,5 @@
+sentence-transformers==3.4.1
+transformers==4.48.3
+numpy==2.2.3
+psycopg[binary]==3.2.5
+pypdf==5.3.0
